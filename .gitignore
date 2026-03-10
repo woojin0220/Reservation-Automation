@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Redundant/Temporary files
+*.zip
+test.py
+credentials.json
+setup_google_calendar.md
+
+# OS files
+.DS_Store
