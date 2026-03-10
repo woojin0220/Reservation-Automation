@@ -36,16 +36,9 @@ message_service = SolapiMessageService(SOLAPI_API_KEY, SOLAPI_API_SECRET)
 
 # ✅ 사용자 이름 → 전화번호
 PHONE_NUMBERS = {
-    "홍우진": "01094212941",
-    "형준 김": "01038524547",
-    "DongHeon Kim": "01029390532",
-    "공진우": "01025032123",
-    "조익현": "01056303180",
-    "DaeGyeong Roh": "01055049957",
-    "Hongju Jeong": "01057590790",
-    "이서진": "01077642172",
-    "유진": "01055901595",
-    "919 MS": "01099912281",
+    "User1": "01012345678",
+    "User2": "01087654321",
+    "User3": "01055554444",
 }
 # ✅ HMAC 인증 헤더 생성
 # def get_auth_header():

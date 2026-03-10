@@ -14,60 +14,26 @@ notion = Client(auth=NOTION_TOKEN)
 
 # ✅ 사용자 이름 → Notion 사용자 ID 매핑 (게스트 포함)
 NAME_TO_ID = {
-    "형준 김": "4380a751-aded-451e-a504-80c738e094bc",
-    "홍우진": "4b582d57-0a8a-41d9-b284-37920fd35dbb",
-    "919 MS": "104d872b-594c-8193-bc28-0002be0506f7",
-    "조익현": "f7d5d1a8-4656-43fc-b4eb-2f185c9ffef8",
-    "DongHeon Kim": "180d872b-594c-8163-859f-00029f6f748e",
-    "Hongju Jeong": "dd677e81-653a-46d5-81f1-5778b2ecb964",
-    "DaeGyeong Roh": "cfdaa5f7-2c01-44c5-a957-79e504383e4b",
-    "유진": "e21666fa-a876-47cf-ac92-b80d29acb46d",
-    "공진우": "7fd8bf0b-15fa-4f40-ac2c-9c43f38bb767",
-    "이서진": "f28d30d8-0cba-4e33-a0fc-c36b44eef490"
+    "User1": "dummy-id-1",
+    "User2": "dummy-id-2",
+    "User3": "dummy-id-3",
 }
 
 # ✅ 청소 당번표 (요일별 시간대 → 담당자 이름)
 CLEANING_SCHEDULE = {
     "월요일": {
-        (0, 11): "Hongju Jeong",
-        (11, 16): "Hongju Jeong",
-        (16, 20): "Hongju Jeong",
-        (20, 24): "919 MS",
+        (0, 11): "User1",
+        (11, 16): "User1",
+        (16, 20): "User1",
+        (20, 24): "User2",
     },
     "화요일": {
-        (0, 11): "DongHeon Kim",
-        (11, 16): "DongHeon Kim",
-        (16, 20): "DongHeon Kim",
-        (20, 24): "DaeGyeong Roh",
+        (0, 11): "User3",
+        (11, 16): "User3",
+        (16, 20): "User3",
+        (20, 24): "User1",
     },
-    "수요일": {
-        (0, 11): "홍우진",
-        (11, 16): "홍우진",
-        (16, 20): "홍우진",
-        (20, 24): "919 MS",
-    },
-    "목요일": {
-        (0, 11): "조익현",
-        (11, 16): "DaeGyeong Roh",
-        (16, 20): "DaeGyeong Roh",
-        (20, 24): "이서진",
-    },
-    "금요일": {
-        (0, 11): "Hongju Jeong",
-        (11, 16): "DongHeon Kim",
-        (16, 20): "공진우",
-        (20, 24): "홍우진",
-    },
-    "토요일": {
-        (0, 11): "공진우",
-        (11, 16): "공진우",
-        (16, 24): "조익현",
-    },
-    "일요일": {
-        (0, 11): "이서진",
-        (11, 16): "이서진",
-        (16, 24): "유진",
-    },
+    # Add other days as needed...
 }
 
 # 요일/시간 → 청소 담당자 이름 반환

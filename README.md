@@ -6,7 +6,7 @@
 
 A robust automation system that synchronizes Notion reservation data with KakaoTalk notifications via Solapi. This project automates cleaning staff assignments and sends real-time/scheduled reminders to both staff and customers.
 
-## 🚀 Key Features
+## Key Features
 
 -   **Automated Cleaning Assignment**: Automatically assigns "Front" and "Back" cleaning staff in Notion based on a predefined weekly schedule.
 -   **KakaoTalk Notifications**: Integrates with Solapi to send Alimtalk (KakaoTalk Templates).
@@ -14,20 +14,20 @@ A robust automation system that synchronizes Notion reservation data with KakaoT
 -   **Notion Integration**: Real-time synchronization with Notion databases.
 -   **Flexible Management**: Includes utilities to list and cancel scheduled messages.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 -   **Language**: Python 3.8+, JavaScript (Node.js)
 -   **Core Libraries**: `notion-client`, `solapi`, `python-dotenv`, `axios`
 -   **Infrastructure**: Notion API, Solapi API
 
-## 📋 Prerequisites
+## Prerequisites
 
 -   Python 3.8 or higher
 -   Node.js 14 or higher
 -   Notion Integration Token & Database ID
 -   Solapi API Key & Secret
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
 1.  **Clone the repository**:
     ```bash
@@ -50,7 +50,7 @@ A robust automation system that synchronizes Notion reservation data with KakaoT
     cp .env.example .env
     ```
 
-## 📂 Project Structure
+## Project Structure
 
 -   `reserving_automation.py`: Main script for Notion query and KakaoTalk sending.
 -   `assign_cleaning.py`: Automated logic for assigning cleaning duties.
@@ -58,7 +58,7 @@ A robust automation system that synchronizes Notion reservation data with KakaoT
 -   `reserved_message.js`: Utility for viewing scheduled Solapi messages.
 -   `delete_reserved_message.js`: Utility for deleting scheduled Solapi messages.
 
-## 🚦 Usage
+## Usage
 
 ### Cleaning Assignment
 To automatically assign cleaners based on the schedule:
@@ -81,7 +81,7 @@ node reserved_message.js
 node delete_reserved_message.js
 ```
 
-## 🛡️ Security
+## Security
 
 This project uses environment variables (`.dotenv`) to manage sensitive API keys. Never commit your `.env` file to version control. Refer to `.env.example` for required fields.
 
